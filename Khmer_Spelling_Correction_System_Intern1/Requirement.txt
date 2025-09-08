@@ -1,0 +1,19 @@
+Tools and Sofware:
+• Programming Language: Python 3.1x
+• Editor/IDE: VS Code with extension for Python, GitLens, and Live Server
+• Web Framework: Flask for backend APIs and the web interface
+• Frontend: HTML, CSS3, JavaScript, Bootstrap
+
+Libraries Installed
+• re (regular expressions) for text normalization
+• pybktree: for BK-Tree with Levenshtein distance
+• khmernltk: for Khmer tokenizer and segmentation
+• collections and counter: for token frequency handling
+• scikit-learn: for evaluation metric (accuracy, precision, recall, f1-score)
+• pandas and numpy: for dataset handling and preprocessing
+• flask: for web application deployment
+
+System Requirements
+• Minimum: 8 GB RAM, 2.4 GHz CPU, and Python 3.x installed
+• Optional: GPU/TPU-enable cloud resource
+These tools were chosen for their flexibility, performance, and support for Natural
